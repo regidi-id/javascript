@@ -1,6 +1,6 @@
 {
   "name": "@regidi-id/sdk",
-  "version": "0.1.0-rc.3",
+  "version": "0.1.0-rc.4",
   "type": "module",
   "private": false,
   "exports": {
@@ -42,7 +42,8 @@
     "jose": "^6.2.18"
   },
   "scripts": {
-    "build": "node --check server.mjs && node --check browser.mjs && node --check node.mjs"
+    "build": "node --check server.mjs && node --check browser.mjs && node --check node.mjs",
+    "test": "node --test"
   },
   "author": "Rounver Corp.",
   "license": "MIT",

@@ -11,9 +11,10 @@ function check(ok, code = "invalid_configuration") {
   if (!ok) throw new RegidiError(code);
 }
 export function trusted(value) {
-  const url = new URL(value);
+  const url = typeof value === "string" ? URL.parse(value) : null;
   check(
-    !url.username &&
+    url &&
+      !url.username &&
       !url.password &&
       !/[?#*]/.test(value) &&
       (url.protocol === "https:" ||

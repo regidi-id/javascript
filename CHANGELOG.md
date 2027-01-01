@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.0-rc.4
+
+Report missing or malformed issuer and callback URLs with the SDK error code `invalid_configuration`. Document temporal units and the ID token audience in the SDK README. Candidate releases use OIDC staging and the `next` dist-tag.
+
 ## 0.1.0-rc.3
 
 Official @regidi-id scope, signed-in agent examples, public SDK types and MIT licensing for the code packages and examples. For testing only.
